@@ -40,7 +40,7 @@ Certified Investment Manager (KOFIA, 2025).
 ## Contact
 
 - Email — jhg.park0304@gmail.com
-- LinkedIn — _coming soon_
+- LinkedIn — https://www.linkedin.com/in/juhyeong-park-993bb0198/
 - Location — London, UK
 
 ---
